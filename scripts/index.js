@@ -29,3 +29,10 @@ document.addEventListener('keydown', event => {
 window.addEventListener('resize', () => {
     if (window.innerWidth > 767) closeMenu();
 })
+
+// Copy Email
+// const copyBtn = document.querySelector('.copy-email');
+
+// copyBtn.addEventListener('click', () => {
+//     navigator.clipboard.writeText('aniekwechristian21@gmail.com');
+// })
