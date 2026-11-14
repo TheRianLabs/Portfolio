@@ -8,8 +8,6 @@ hamMenu.addEventListener('click', () => {
     navLinks.classList.toggle('is-open', !isOpen);
     hamMenu.setAttribute('aria-expanded', !isOpen);
     hamMenu.setAttribute('aria-label', isOpen ? 'Open navigation menu': 'Close navigation menu');
-
-    console.log(isOpen);
 });
 
 function closeMenu() {
@@ -28,6 +26,13 @@ document.addEventListener('keydown', event => {
 
 window.addEventListener('resize', () => {
     if (window.innerWidth > 767) closeMenu();
+})
+
+document.addEventListener('click', event => {
+    const clickedInsideMenu = navLinks.contains(event.target);
+    const clickedToggle = hamMenu.contains(event.target);
+
+    if (!clickedInsideMenu && !clickedToggle) closeMenu();
 })
 
 // Copy Email

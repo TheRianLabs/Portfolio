@@ -45,6 +45,10 @@
     html {
         scroll-behavior: smooth;
     }
+
+    .tech-track {
+        animation: none;
+    }
 }
 
 body {
@@ -473,13 +477,16 @@ section {
 }
 
 /* ---------- Footer ---------- */
+footer {
+    border-top: var(--border-width) solid var(--border);
+    padding-block: 2.5rem;
+}
+
 .footer-container {
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap-reverse;
-    gap: var(--card-spacing);
-    /* margin-left: 2rem; */
-    padding-bottom: 1rem;
+    gap: 2rem;
 }
 .title-copy {
     display: flex;
