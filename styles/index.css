@@ -166,6 +166,11 @@ section {
     letter-spacing: 0.04em;
 }
 
+.freelance {
+    color: var(--text-primary);
+    font-size: var(--fs-small);
+}
+
 .hero-title {
     font-weight: var(--fw-bold);
     line-height: 1.12;
@@ -433,11 +438,27 @@ section {
     margin-top: auto;
 }
 
-/* ---------- Contact ---------- */
+/* ---------- Build ---------- */
+.build-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--card-spacing);
+}
+
+.build-list li {
+    list-style-type: circle;
+    margin-left: 2rem;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+/* ---------- Build / Contact ---------- */
+.build-section,
 .contact-section {
     margin-block: var(--section-spacing);
 }
 
+.build-title,
 .contact-title {
     font-size: var(--fs-section);
     letter-spacing: 0.04em;

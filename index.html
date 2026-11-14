@@ -44,7 +44,7 @@
     <main>
         <section class="hero-section container" aria-labelledby="hero-title" id="hero">
             <div class="hero-texts">
-                <p class="hero-eyebrow">Frontend Developer</p>
+                <p class="hero-eyebrow">Frontend Developer <span class="freelance">· Open to internships and freelance</span></p>
                 <h1 class="hero-title" id="hero-title">Hello, I'm Christian.</h1>
                 <p class="hero-description">
                     I'm a frontend developer who enjoys turning ideas and designs into 
@@ -72,11 +72,11 @@
             <div class="left-about-section">
                 <h2 class="about-introduction">About Me</h2>
                 <div class="about-description">
-                    <p>I'm a Frontend Developer passionate about building clean, responsive, and user-friendly websites. I enjoy turning ideas and designs into functional web experiences that look good and work well across different devices.</p>
+                    <p>I'm Christian, a frontend developer and Computer Science student at Enugu State University of Science and Technology. I build with HTML, CSS and vanilla JavaScript.</p>
     
-                    <p>I work with HTML, CSS, JavaScript, and React to create websites and interactive interfaces. I also enjoy challenging myself with new projects, solving problems, and continuously improving my development skills.</p>
+                    <p>I like work where the details matter. I rebuilt GroundDesk from a Figma file, and GitHub Finder pulls live data from the GitHub API.</p>
     
-                    <p>My goal is to build meaningful digital experiences while growing into a well-rounded developer.</p>
+                    <p>I'm available for internships and freelance projects.</p>
                 </div>
             </div>
 
@@ -242,6 +242,47 @@
             <p class="feature-text">A selection of my recent projects showcasing my frontend development skills.</p>
 
             <div class="projects-container">
+                
+                <div class="card-container">
+                    <div class="image-container">
+                        <img 
+                            src="./assets/projects/github-finder.webp" 
+                            alt="GitHub Finder"
+                            width="500"
+                            height="250"
+                            class="project-img"
+                            loading="lazy"
+                        >
+                        <!-- <p class="badge">Live</p> -->
+                    </div>
+
+                    <div class="card-information">
+                        <h2 class="card-title">GitHub Finder</h2>
+                        <p>Search any GitHub username and see their repositories, followers and profile details, pulled live from the GitHub REST API.</p>
+
+                        <div class="project-track">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Javascript</span>
+                        </div>
+
+                        <div class="card-links">
+                            <a 
+                                href="https://github-finder-two-orpin.vercel.app" 
+                                target="_blank" 
+                                rel="noopener noreferrer"
+                                class="button button-primary"
+                            >Live demo</a>
+                            <a 
+                                href="https://github.com/TheRianLabs/GitHub-Finder" 
+                                target="_blank" 
+                                rel="noopener noreferrer"
+                                class="button button-secondary"
+                            >View on GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
                 <div class="card-container">
                     <div class="image-container">
                         <img 
@@ -257,7 +298,7 @@
 
                     <div class="card-information">
                         <h2 class="card-title">GroundDesk</h2>
-                        <p>A modern SaaS landing page built to showcase a software product through a clean layout, clear messaging, and responsive design. Recreated from a Figma design using HTML, CSS, and JavaScript.</p>
+                        <p>Landing page for a fictional cloud storage product, rebuilt from a Figma design. It includes a monthly and annual pricing toggle, a testimonial carousel, and light and dark dashboard mockups.</p>
 
                         <div class="project-track">
                             <span>HTML</span>
@@ -297,7 +338,7 @@
 
                     <div class="card-information">
                         <h2 class="card-title">Swifty</h2>
-                        <p>A modern, responsive website built with HTML, CSS, and JavaScript, with a focus on clean design, usability, and creating a smooth browsing experience.</p>
+                        <p>Landing page for Swift, a fictional buy-now-pay-later service. It lays out two payment plans, an in-store checkout flow and an FAQ, with all the copy written for the product.</p>
 
                         <div class="project-track">
                             <span>HTML</span>
@@ -321,46 +362,6 @@
                         </div>
                     </div>
                 </div>
-
-                <div class="card-container">
-                    <div class="image-container">
-                        <img 
-                            src="./assets/projects/github-finder.webp" 
-                            alt="GitHub Finder"
-                            width="500"
-                            height="250"
-                            class="project-img"
-                            loading="lazy"
-                        >
-                        <!-- <p class="badge">Live</p> -->
-                    </div>
-
-                    <div class="card-information">
-                        <h2 class="card-title">GitHub Finder</h2>
-                        <p>A web application that allows users to search for GitHub profiles and explore developer information using the GitHub API. Built with HTML, CSS, and JavaScript.</p>
-
-                        <div class="project-track">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Javascript</span>
-                        </div>
-
-                        <div class="card-links">
-                            <a 
-                                href="https://github-finder-two-orpin.vercel.app" 
-                                target="_blank" 
-                                rel="noopener noreferrer"
-                                class="button button-primary"
-                            >Live demo</a>
-                            <a 
-                                href="https://github.com/TheRianLabs/GitHub-Finder" 
-                                target="_blank" 
-                                rel="noopener noreferrer"
-                                class="button button-secondary"
-                            >View on GitHub</a>
-                        </div>
-                    </div>
-                </div>
                 
                 <div class="card-container">
                     <div class="image-container">
@@ -377,7 +378,7 @@
 
                     <div class="card-information">
                         <h2 class="card-title">Quiz App</h2>
-                        <p>An interactive quiz application that allows users to answer questions, test their knowledge, and receive feedback based on their answers. Built with HTML, CSS, and JavaScript.</p>
+                        <p>A 10-question quiz on beginner JavaScript that gives feedback on every answer and a final score. Built with vanilla JavaScript.</p>
 
                         <div class="project-track">
                             <span>HTML</span>
@@ -405,8 +406,19 @@
             </div>
         </section>
 
+        <section class="build-section container">
+            <div>
+                <h2 class="build-title">What I can build for you</h2>
+                <ul class="build-list">
+                    <li>Landing pages for small businesses and products</li>
+                    <li>Figma-to-code: send a design, get a responsive site</li>
+                    <li>Fixes for existing sites: broken mobile layouts, slow pages</li>
+                </ul>
+            </div>
+        </section>
+
         <section class="contact-section container" id="contact">
-            <h2 class="contact-title">Get in Touch</h2>
+            <h2 class="contact-title">Start a project</h2>
             <p class="contact-introduction">Have a project in mind, an opportunity to discuss, or just want to connect? I'd love to hear from you. Feel free to reach out through email or connect with me on any of my social platforms. I'm always open to meaningful conversations and new opportunities.</p>
             <a href="mailto:aniekwechristian21@gmail.com?subject=Project%20Enquiry"
                 class="copy-email button">
